@@ -120,23 +120,4 @@ The primary objective of HospitalTwin is to demonstrate how Digital Twin technol
 - Integration with additional healthcare knowledge sources.
 - Scalable cloud-based deployment.
 
-## Academic Project
 
-**Project Title:** HospitalTwin – Multi-Agent Digital Twin Architecture for Smart Healthcare Operations
-
-**Department:** Computer Science and Engineering
-
-**Institution:** Amrita School of Computing, Bengaluru  
-Amrita Vishwa Vidyapeetham
-
-**Project Contributors:**
-- M. Varsha
-- S. Sevitha Rukhmini
-- M. Prajjwal
-- M. Pramod Kumar
-
-**Project Guide:** Prof. Dr. Suja P.
-
----
-
-*HospitalTwin is an academic project developed to explore the application of Digital Twin technology, Artificial Intelligence, and intelligent decision-support systems in smart healthcare operations.*
