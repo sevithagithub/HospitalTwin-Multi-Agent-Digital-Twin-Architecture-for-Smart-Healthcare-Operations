@@ -1,0 +1,40 @@
+{
+  "bed_occupancy": {
+    "MAE": 0.026706375003052462,
+    "RMSE": 0.029401908776018185,
+    "training_rows": 48,
+    "evaluation_rows": 12,
+    "data_source": "original public datasets only",
+    "target": "occupancy_rate (0-1)"
+  },
+  "hospital_occupancy": {
+    "MAE": 0.032588461314065266,
+    "RMSE": 0.04985865479217135,
+    "training_rows": 5984,
+    "evaluation_rows": 1649,
+    "data_source": "original public datasets only",
+    "target": "hospital occupancy rate (0-1)",
+    "eligible_hospitals": 127,
+    "latest_snapshot": "2024-06-30",
+    "multispecialty_definition": "At least 5 active General & Acute consultant main specialties in the latest supplied KH03 snapshot"
+  },
+  "icu_demand": {
+    "MAE": 23.244313725490198,
+    "RMSE": 27.35653382661144,
+    "training_rows": 611,
+    "evaluation_rows": 153,
+    "data_source": "original public datasets only"
+  },
+  "medicine_demand": {
+    "status": "not trained",
+    "reason": "No original medicine-demand dataset supplied"
+  },
+  "staff_requirement": {
+    "status": "not trained",
+    "reason": "No original staff-requirement dataset supplied"
+  },
+  "lab_workload": {
+    "status": "not trained",
+    "reason": "No original laboratory-workload dataset supplied"
+  }
+}

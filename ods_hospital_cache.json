@@ -1,0 +1,275 @@
+{
+  "RAL": {
+    "name": "ROYAL FREE LONDON NHS FOUNDATION TRUST",
+    "postcode": "NW3 2QG",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RWD": {
+    "name": "UNITED LINCOLNSHIRE TEACHING HOSPITALS NHS TRUST",
+    "postcode": "LN2 5QY",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RRV": {
+    "name": "UNIVERSITY COLLEGE LONDON HOSPITALS NHS FOUNDATION TRUST",
+    "postcode": "NW1 2PG",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RTD": {
+    "name": "THE NEWCASTLE UPON TYNE HOSPITALS NHS FOUNDATION TRUST",
+    "postcode": "NE7 7DN",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RH5": {
+    "name": "SOMERSET NHS FOUNDATION TRUST",
+    "postcode": "TA1 5DA",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RM3": {
+    "name": "NORTHERN CARE ALLIANCE NHS FOUNDATION TRUST",
+    "postcode": "M6 8HD",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RX1": {
+    "name": "NOTTINGHAM UNIVERSITY HOSPITALS NHS TRUST",
+    "postcode": "NG7 2UH",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RJ1": {
+    "name": "GUY'S AND ST THOMAS' NHS FOUNDATION TRUST",
+    "postcode": "SE1 7EH",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RWE": {
+    "name": "UNIVERSITY HOSPITALS OF LEICESTER NHS TRUST",
+    "postcode": "LE1 5WW",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RN5": {
+    "name": "HAMPSHIRE HOSPITALS NHS FOUNDATION TRUST",
+    "postcode": "RG24 9NA",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "R0A": {
+    "name": "MANCHESTER UNIVERSITY NHS FOUNDATION TRUST",
+    "postcode": "M13 9WL",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RHQ": {
+    "name": "SHEFFIELD TEACHING HOSPITALS NHS FOUNDATION TRUST",
+    "postcode": "S5 7AU",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RTG": {
+    "name": "UNIVERSITY HOSPITALS OF DERBY AND BURTON NHS FOUNDATION TRUST",
+    "postcode": "DE22 3NE",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RYR": {
+    "name": "UNIVERSITY HOSPITALS SUSSEX NHS FOUNDATION TRUST",
+    "postcode": "BN11 2DH",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RK9": {
+    "name": "UNIVERSITY HOSPITALS PLYMOUTH NHS TRUST",
+    "postcode": "PL6 8DH",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RJE": {
+    "name": "UNIVERSITY HOSPITALS OF NORTH MIDLANDS NHS TRUST",
+    "postcode": "ST4 6QG",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RWA": {
+    "name": "HULL UNIVERSITY TEACHING HOSPITALS NHS TRUST",
+    "postcode": "HU3 2JZ",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "R1H": {
+    "name": "BARTS HEALTH NHS TRUST",
+    "postcode": "E1 2ES",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RGT": {
+    "name": "CAMBRIDGE UNIVERSITY HOSPITALS NHS FOUNDATION TRUST",
+    "postcode": "CB2 0QQ",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RVR": {
+    "name": "EPSOM AND ST HELIER UNIVERSITY HOSPITALS NHS TRUST",
+    "postcode": "SM5 1AA",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RWP": {
+    "name": "WORCESTERSHIRE ACUTE HOSPITALS NHS TRUST",
+    "postcode": "WR5 1DD",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RKB": {
+    "name": "UNIVERSITY HOSPITALS COVENTRY AND WARWICKSHIRE NHS TRUST",
+    "postcode": "CV2 2DX",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RJZ": {
+    "name": "KING'S COLLEGE HOSPITAL NHS FOUNDATION TRUST",
+    "postcode": "SE5 9RS",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RWY": {
+    "name": "CALDERDALE AND HUDDERSFIELD NHS FOUNDATION TRUST",
+    "postcode": "HD3 3EA",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RQ3": {
+    "name": "BIRMINGHAM WOMEN'S AND CHILDREN'S NHS FOUNDATION TRUST",
+    "postcode": "B4 6NH",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RTH": {
+    "name": "OXFORD UNIVERSITY HOSPITALS NHS FOUNDATION TRUST",
+    "postcode": "OX3 9DU",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "R0B": {
+    "name": "SOUTH TYNESIDE AND SUNDERLAND NHS FOUNDATION TRUST",
+    "postcode": "SR4 7TP",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RH8": {
+    "name": "ROYAL DEVON UNIVERSITY HEALTHCARE NHS FOUNDATION TRUST",
+    "postcode": "EX2 5DW",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RGN": {
+    "name": "NORTH WEST ANGLIA NHS FOUNDATION TRUST",
+    "postcode": "PE3 9GZ",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "R0D": {
+    "name": "UNIVERSITY HOSPITALS DORSET NHS FOUNDATION TRUST",
+    "postcode": "BH15 2JB",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RVV": {
+    "name": "EAST KENT HOSPITALS UNIVERSITY NHS FOUNDATION TRUST",
+    "postcode": "CT1 3NG",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RAJ": {
+    "name": "MID AND SOUTH ESSEX NHS FOUNDATION TRUST",
+    "postcode": "SS0 0RY",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RR8": {
+    "name": "LEEDS TEACHING HOSPITALS NHS TRUST",
+    "postcode": "LS9 7TF",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RAS": {
+    "name": "THE HILLINGDON HOSPITALS NHS FOUNDATION TRUST",
+    "postcode": "UB8 3NN",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RTF": {
+    "name": "NORTHUMBRIA HEALTHCARE NHS FOUNDATION TRUST",
+    "postcode": "NE29 8NH",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RHM": {
+    "name": "UNIVERSITY HOSPITAL SOUTHAMPTON NHS FOUNDATION TRUST",
+    "postcode": "SO16 6YD",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "REM": {
+    "name": "LIVERPOOL UNIVERSITY HOSPITALS NHS FOUNDATION TRUST",
+    "postcode": "L7 8XP",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RTR": {
+    "name": "SOUTH TEES HOSPITALS NHS FOUNDATION TRUST",
+    "postcode": "TS4 3BW",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  },
+  "RJL": {
+    "name": "NORTHERN LINCOLNSHIRE AND GOOLE NHS FOUNDATION TRUST",
+    "postcode": "DN33 2BA",
+    "latitude": null,
+    "longitude": null,
+    "source": "NHS ODS enrichment optional"
+  }
+}
